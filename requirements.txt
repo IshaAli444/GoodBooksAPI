@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+pymongo
+python-dotenv
+pandas
+httpx
+pytest
+pytest-asyncio
